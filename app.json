@@ -1,0 +1,30 @@
+{
+  "name": "vividflow-hosting",
+  "displayName": "VividFlow Creative Business Concept",
+  "description": "Modern React Vite app with Google Gemini AI integration",
+  "version": "1.0.0",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/vividflow"
+  },
+  "keywords": [
+    "react",
+    "vite",
+    "typescript",
+    "tailwindcss",
+    "gemini",
+    "ai",
+    "creative",
+    "business"
+  ],
+  "license": "MIT",
+  "author": "Your Name",
+  "homepage": "http://localhost:3000",
+  "bugs": {
+    "url": "https://github.com/yourusername/vividflow/issues"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=9.0.0"
+  }
+}

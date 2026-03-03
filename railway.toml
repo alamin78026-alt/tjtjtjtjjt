@@ -1,0 +1,22 @@
+# Deployment configuration for Railway
+# This file is used to configure deployment on Railway.app
+
+# Build command
+# The command to run during the build process
+cmd = "npm run build"
+
+# Start command
+# The command to start the application
+start = "npm run start"
+
+# Environment
+# Set the environment variables
+[env]
+NODE_ENV = "production"
+PORT = "3000"
+
+[[services]]
+name = "app"
+runtime = "node"
+startCommand = "npm run start"
+buildCommand = "npm run build"
